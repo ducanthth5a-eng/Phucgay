@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "p10-addon",
+  "version": "${version}",
+  "name": "P10 Addon",
+  "description": "P10 Addon: Sus Chunk Finder, P10 ESP, Debug, Spawner ESP.",
+  "authors": ["P10"],
+  "environment": "client",
+  "entrypoints": { "meteor": ["com.p10.addon.P10Addon"] },
+  "custom": { "meteor-client:color": "255, 80, 80" },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.11",
+    "meteor-client": "*"
+  }
+}
